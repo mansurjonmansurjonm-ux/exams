@@ -567,4 +567,85 @@ nav a {
     text-decoration: none;
     font-weight: bold;
 }
+.newsletter {
+    background: #ffca42;
+    padding: 60px 7%;
+    text-align: center;
+}
 
+.newsletter h2 {
+    color: #1b3764;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.newsletter p {
+    color: #1b3764;
+    margin-bottom: 25px;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.newsletter-form input {
+    width: 350px;
+    padding: 15px;
+    border: none;
+    outline: none;
+}
+
+.newsletter-form button {
+    background: #1b3764;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    cursor: pointer;
+}
+
+.footer {
+    background: #1b3764;
+    color: white;
+    padding: 60px 7% 20px;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-bottom: 40px;
+}
+
+.footer-about,
+.footer-links,
+.footer-contact {
+    width: 25%;
+}
+
+.footer-about span {
+    color: #ffca42;
+}
+
+.footer h3 {
+    margin-bottom: 20px;
+}
+
+.footer p {
+    color: #d5dce8;
+    line-height: 1.7;
+}
+
+.footer-links a {
+    display: block;
+    color: #d5dce8;
+    text-decoration: none;
+    margin-bottom: 12px;
+}
+
+.footer-bottom {
+    border-top: 1px solid #526789;
+    padding-top: 20px;
+    text-align: center;
+}
