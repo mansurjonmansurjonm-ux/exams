@@ -308,3 +308,44 @@ nav a {
     color: #969aa0;
     font-size: 13px;
 }
+.get-book {
+    background: #1b3764;
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.get-book-text {
+    width: 50%;
+}
+
+.get-book-text h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.get-book-text p {
+    color: #b4c7e7;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+.get-book-text button {
+    background: transparent;
+    color: white;
+    border: 2px solid #ffca42;
+    padding: 15px 30px;
+    cursor: pointer;
+}
+
+.get-book-image {
+    width: 40%;
+}
+
+.get-book-image img {
+    width: 100%;
+    display: block;
+}
