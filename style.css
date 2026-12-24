@@ -270,3 +270,41 @@ nav a {
     font-size: 13px;
     margin-top: 8px;
 }
+.trusted {
+    padding: 80px 7%;
+    text-align: center;
+    background: white;
+}
+
+.trusted h2 {
+    color: #1b3764;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.trusted-description {
+    color: #969aa0;
+    margin-bottom: 50px;
+}
+
+.trusted-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+}
+
+.trusted-item {
+    width: 25%;
+}
+
+.trusted-item h3 {
+    color: #1b3764;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.trusted-item p {
+    color: #969aa0;
+    font-size: 13px;
+}
