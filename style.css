@@ -404,3 +404,53 @@ nav a {
     color: #1b3764;
     line-height: 1.6;
 }
+.knowledge {
+    background: #f4f7fc;
+    padding:80px 7% ;
+    position:relative;
+    bottom:650px;
+}
+
+.knowledge h2 {
+    color: #1b3764;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.knowledge-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.knowledge-card {
+    background: white;
+    padding: 35px;
+    min-height: 150px;
+    border-radius: 5px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.knowledge-card p {
+    color: #1b3764;
+    line-height: 1.7;
+    color:gray;
+}
+.button123{
+    background-color:#FFCA42 ;
+    padding:10px 25px;
+    position:relative;
+    left:220px;
+}
+.pppp{
+    position:relative;
+    left:350px;
+}
+.pp{
+    color:gray;
+}
+.ppp{
+    position: relative;
+    top:px;
+}
