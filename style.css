@@ -204,4 +204,69 @@ nav a {
 .book-text img{
     width:20px
 }
+.about {
+    background: #f4f7fc;
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 60px;
+}
 
+.about-image {
+    width: 45%;
+    border: 5px solid #ffca42;
+}
+
+.about-image img {
+    width: 100%;
+    display: block;
+}
+
+.about-text {
+    width: 45%;
+}
+
+.about-text h2 {
+    color: #1b3764;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.about-text > p {
+    color: #969aa0;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.stats {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.stats div {
+    border-right: 1px solid #ffca42;
+    padding-right: 20px;
+}
+
+.stats h3 {
+    color: #1b3764;
+    font-size: 28px;
+}
+
+.stats p {
+    color: #969aa0;
+    font-size: 12px;
+}
+
+.author-info {
+    background: #1b3764;
+    color: white;
+    padding: 20px;
+}
+
+.author-info p {
+    font-size: 13px;
+    margin-top: 8px;
+}
