@@ -349,3 +349,58 @@ nav a {
     width: 100%;
     display: block;
 }
+.learn {
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    background: #f4f7fc;
+}
+
+.learn-image {
+    width: 80%;
+}
+
+.learn-image img {
+    width: 100%;
+    display: block;
+    position :relative;
+    left:600px; 
+    bottom: 450px;
+   
+}
+
+.learn-content {
+    width: 55%;
+}
+
+.learn-content h2 {
+    color: #1b3764;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.learn-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+}
+
+.learn-item {
+    background: white;
+    padding: 25px;
+}
+
+.learn-item span {
+    background: #ffca42;
+    color: #1b3764;
+    padding: 10px 13px;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.learn-item p {
+    color: #1b3764;
+    line-height: 1.6;
+}
