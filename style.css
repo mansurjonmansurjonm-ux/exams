@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    color: #1b3764;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background: #1b3764;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    color: white;
+    font-size: 22px;
+}
+
+.social {
+    display: flex;
+    gap: 8px;
+}
+
+.social a {
+    background: white;
+    color: #1b3764;
+    width: 25px;
+    height: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    font-size: 13px;
+}
+
+.order {
+    display: inline-block;
+    background: #ffca42;
+    color: #1b3764;
+    padding: 14px 25px;
+    font-size: 13px;
+}
+
+.hero {
+    background: #1b3764;
+    color: white;
+    padding: 65px 7%;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.welcome {
+    color: #ffca42;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    font-weight: normal;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.description {
+    color: #c5cbd5;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.demo {
+    color: white;
+    border-bottom: 1px solid #ffca42;
+    padding-bottom: 5px;
+    font-size: 13px;
+}
+
+.book-info {
+    display: flex;
+    gap: 30px;
+    margin-top: 35px;
+}
+
+.book-info h3 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.book-info p {
+    font-size: 12px;
+    color: #c5cbd5;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.hero-image img {
+    width: 85%;
+    max-width: 420px;
+    border: 6px solid #dce2eb;
+}
+.author-books {
+    background: white;
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.author-books h2 {
+    font-size: 28px;
+    font-weight: normal;
+}
+
+.line {
+    width: 40px;
+    height: 2px;
+    background: #ffca42;
+    margin: 15px auto 35px;
+}
+
+.books-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.book {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    text-align: left;
+    flex: 1;
+}
+
+.book img {
+    width: 45%;
+    border: 3px solid #e5e8ed;
+    box-shadow: 0 2px 6px #aaa;
+}
+
+.book-text h3 {
+    font-size: 19px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.book-text p {
+    font-size: 12px;
+    color: #777;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.book-text .price {
+    color: #ffca42;
+}
+
+.book-button {
+    display: inline-block;
+    border: 1px solid #ffca42;
+    color: #1b3764;
+    padding: 10px 20px;
+    font-size: 12px;
+    margin-top: 5px;
+}
+.book-text img{
+    width:20px
+}
+
